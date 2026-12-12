@@ -1,0 +1,13 @@
+/* X's virtual list re-measures cells, so a hidden/collapsed cell closes up cleanly */
+.xns-hidden, .xns-pending { display: none !important; }
+.xns-collapsed > :not(.xns-bar) { display: none !important; }
+.xns-bar {
+  display: block;
+  font: 13px/1.4 system-ui, "Segoe UI", Tahoma, sans-serif;
+  color: #8b98a5;
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+  cursor: pointer;
+  user-select: none;
+}
+.xns-bar:hover { background: rgba(128, 128, 128, 0.1); }
